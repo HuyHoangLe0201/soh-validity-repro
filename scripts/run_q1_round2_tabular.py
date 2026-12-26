@@ -36,7 +36,10 @@ from pathlib import Path
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
-import torch
+try:
+    import torch
+except ImportError:  # optional PyTorch dependency
+    torch = None  # type: ignore[assignment]
 import xgboost as xgb
 from scipy import stats
 from sklearn.ensemble import RandomForestRegressor
@@ -48,7 +51,8 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 warnings.filterwarnings("ignore")
-torch.set_num_threads(4)
+if torch is not None:
+    torch.set_num_threads(4)
 
 SCRATCH = Path(os.environ.get("SOH_WORK_ROOT", str(Path(__file__).resolve().parents[1])))
 RES = SCRATCH / "repo_cache/results"

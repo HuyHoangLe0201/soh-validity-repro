@@ -20,8 +20,14 @@ import warnings
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
-import torch
-import torch.nn as nn
+try:
+    import torch
+    import torch.nn as nn
+    _NN_MODULE = nn.Module
+except ImportError:  # optional PyTorch dependency
+    torch = None  # type: ignore[assignment]
+    nn = None  # type: ignore[assignment]
+    _NN_MODULE = object
 import xgboost as xgb
 from sklearn.base import clone
 from sklearn.ensemble import RandomForestRegressor
@@ -47,7 +53,7 @@ def add_labels(d, nominal):
     return d.reset_index(drop=True)
 
 
-class MLP(nn.Module):
+class MLP(_NN_MODULE):
     def __init__(self, d, h=16):
         super().__init__()
         self.net = nn.Sequential(nn.Linear(d, h), nn.ReLU(), nn.Dropout(0.1),

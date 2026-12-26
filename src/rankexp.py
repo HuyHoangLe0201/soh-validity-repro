@@ -21,7 +21,10 @@ from pathlib import Path
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
-import torch
+try:
+    import torch
+except ImportError:  # optional PyTorch dependency
+    torch = None  # type: ignore[assignment]
 import xgboost as xgb
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.impute import SimpleImputer
@@ -33,7 +36,8 @@ from sklearn.preprocessing import StandardScaler
 from harness import mlp_fit_predict
 
 warnings.filterwarnings("ignore")
-torch.set_num_threads(4)
+if torch is not None:
+    torch.set_num_threads(4)
 
 DEFAULTS = {
     "Ridge": {"alpha": 1.0},

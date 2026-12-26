@@ -17,8 +17,14 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import torch
-import torch.nn as nn
+try:
+    import torch
+    import torch.nn as nn
+    _NN_MODULE = nn.Module
+except ImportError:  # optional PyTorch dependency
+    torch = None  # type: ignore[assignment]
+    nn = None  # type: ignore[assignment]
+    _NN_MODULE = object
 from sklearn.impute import SimpleImputer
 
 warnings.filterwarnings("ignore")
@@ -72,7 +78,7 @@ def build_window_matrix(d: pd.DataFrame, L: int = L_SEQ) -> np.ndarray:
     return W
 
 
-class GRUNet(nn.Module):
+class GRUNet(_NN_MODULE):
     def __init__(self, f: int, h: int = 32):
         super().__init__()
         self.rnn = nn.GRU(f, h, batch_first=True)
