@@ -1,0 +1,27 @@
+kind,structure,rho_batch,test,p_or_null_rej,note
+empirical_matr,P3_policy70_logo,,batch_level_signflip_SE_G3,0.25,exact_enum (8 draws; floor=0.25)
+empirical_matr,P3_policy70_logo,,within_batch_centered_policy_RMSE_signflip,1.0,removes batch mean shift before MC sign-flip (50k)
+mc_null_sim_1000,MATR_3batch_70pol,0.0,unit_signflip_type1,0.051,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.0,unit_bootstrap_type1,0.064,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.0,batch_mean_ttest_type1,0.037,"df=2, nominal=0.05"
+mc_null_sim_1000,MATR_3batch_70pol,0.1,unit_signflip_type1,0.318,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.1,unit_bootstrap_type1,0.337,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.1,batch_mean_ttest_type1,0.05,"df=2, nominal=0.05"
+mc_null_sim_1000,MATR_3batch_70pol,0.25,unit_signflip_type1,0.505,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.25,unit_bootstrap_type1,0.524,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.25,batch_mean_ttest_type1,0.047,"df=2, nominal=0.05"
+mc_null_sim_1000,MATR_3batch_70pol,0.5,unit_signflip_type1,0.65,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.5,unit_bootstrap_type1,0.66,nominal=0.05
+mc_null_sim_1000,MATR_3batch_70pol,0.5,batch_mean_ttest_type1,0.055,"df=2, nominal=0.05"
+mc_null_sim_1000,XJTU_6batch_55cell,0.0,unit_signflip_type1,0.047,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.0,unit_bootstrap_type1,0.059,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.0,batch_mean_ttest_type1,0.049,"df=5, nominal=0.05"
+mc_null_sim_1000,XJTU_6batch_55cell,0.1,unit_signflip_type1,0.147,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.1,unit_bootstrap_type1,0.162,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.1,batch_mean_ttest_type1,0.053,"df=5, nominal=0.05"
+mc_null_sim_1000,XJTU_6batch_55cell,0.25,unit_signflip_type1,0.283,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.25,unit_bootstrap_type1,0.307,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.25,batch_mean_ttest_type1,0.06,"df=5, nominal=0.05"
+mc_null_sim_1000,XJTU_6batch_55cell,0.5,unit_signflip_type1,0.426,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.5,unit_bootstrap_type1,0.441,nominal=0.05
+mc_null_sim_1000,XJTU_6batch_55cell,0.5,batch_mean_ttest_type1,0.053,"df=5, nominal=0.05"

@@ -1,0 +1,4 @@
+evaluation_domain,n_policies,n_rows,pooled_lgbm,pooled_ridge,pooled_winner,balanced_lgbm,balanced_ridge,balanced_winner,macro_lgbm,macro_ridge,macro_winner,lgbm_policy_wins
+"All cycles, F1",70,114688,4.1651,3.2932,Ridge,2.8235,3.1523,LightGBM,2.2625,2.9747,LightGBM,58/70
+"Late 40%, F1",70,45917,3.4354,4.0178,LightGBM,2.6379,3.6971,LightGBM,2.2372,3.4975,LightGBM,64/70
+"All cycles, F1+",70,114688,1.9292,3.0841,LightGBM,1.6957,3.0511,LightGBM,1.4367,2.7074,LightGBM,66/70

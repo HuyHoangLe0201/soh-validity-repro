@@ -1,0 +1,2 @@
+domain,N_rows,U_policies,R_pooled_lgbm,R_pooled_ridge,R_balanced_lgbm,R_balanced_ridge,lambda_star,R_at_lambda_star,abs_diff_at_lambda_star
+"All cycles, F1",114688,70,4.165084,3.29324,2.823501,3.152256,0.767976,3.185524,0.0

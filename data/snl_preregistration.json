@@ -1,0 +1,85 @@
+{
+  "preregistration_id": "SNL-CONF-R32-2026-12-23",
+  "locked_utc": "2026-12-23T02:42:45.339793+00:00",
+  "dataset_downloaded_at_lock": false,
+  "source": {
+    "name": "Sandia National Laboratories (SNL) Commercial 18650 Aging Dataset",
+    "primary_citation": "Preger et al. (2020), J. Electrochem. Soc. 167, 120532",
+    "archive": "Zenodo BatteryLife_Processed record 21149533 (SNL.zip)",
+    "url": "https://zenodo.org/api/records/21149533/files/SNL.zip/content"
+  },
+  "strict_charge_only_f1_features": [
+    "t_cc",
+    "t_cccv",
+    "t_ratio",
+    "v_cc_start",
+    "v_cc_end",
+    "v_cccv_start",
+    "i_cccv_mean"
+  ],
+  "feature_extraction_rule": "Extracted purely from charging segments (current > 0); CC/CV transition detected inside each cycle's charge segment; t_ratio = t_cccv / t_cc clipped to NaN when >= 20; also record cum_hours from time_in_s for wall-clock aging cost.",
+  "labels_and_qc": {
+    "Q_nom_Ah_by_chemistry": {
+      "LFP": 1.1,
+      "NCA": 3.2,
+      "NMC": 3.0
+    },
+    "QD_ref_rule": "median discharge capacity across recorded cycles 2..6 per cell (fallback to first 5 recorded cycles if cycles 2..6 absent)",
+    "SOH_rated": "100 * QD / Q_nom",
+    "SOH_ref": "100 * QD / QD_ref",
+    "target_label_primary": "SOH_rated",
+    "pre_split_filter": "SOH_ref in [55, 105], finite QD and at least 5 finite F1 features, cells with >= 50 valid cycles"
+  },
+  "deterministic_cutoff_rule": {
+    "formula": "Computed purely from post-QC median valid cell cycle length L_med without inspecting any model error: N0_lo = max(50, round(0.20*L_med/50)*50), N0_mid = max(100, round(0.35*L_med/50)*50), N0_hi = max(150, round(0.50*L_med/50)*50)",
+    "primary_cutoff": "N0_mid"
+  },
+  "locked_models_and_inference": {
+    "models": [
+      "Ridge",
+      "LightGBM",
+      "XGBoost",
+      "RandomForest"
+    ],
+    "defaults": {
+      "Ridge": {
+        "alpha": 1.0
+      },
+      "LightGBM": {
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "num_leaves": 31,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "XGBoost": {
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "RandomForest": {
+        "n_estimators": 60,
+        "max_samples": 0.3,
+        "max_depth": 10,
+        "min_samples_leaf": 5,
+        "random_state": 42,
+        "n_jobs": 1
+      }
+    },
+    "outer_cv": "5-fold cell-disjoint partition (seed=0)",
+    "allocation_draws": 20,
+    "bootstrap_B": 4000,
+    "bootstrap_seed": 2026,
+    "alpha": 0.05
+  },
+  "confirmatory_hypotheses": {
+    "H1": "Chronological RMSE > matched cell-disjoint RMSE across all 12 (cutoff x 4 tabular models) fixed-cycle pairs.",
+    "H2": "Unified exact-equal-budget factorial dominance margin Gamma_eq > 0 (marginal 95% cell-cluster bootstrap CI lower bound > 0) for LightGBM and Ridge at N0_mid.",
+    "H3": "5% late-stage replacement at fixed budget n yields positive LightGBM absolute RMSE reduction Delta_RMSE = RMSE(E_n) - RMSE(5%) > 0 (95% cell-cluster bootstrap CI lower bound > 0) at N0_mid.",
+    "H4": "Distributed checkpoints (retrospective sparse and prospective causal policies) achieve lower LightGBM RMSE than terminal-only sampling at fixed 5% budget at N0_mid.",
+    "H5": "Diminishing returns in LightGBM dose-response at N0_mid: per-1% RMSE reduction over 0->1% exceeds 5->25% (Delta_{0->1} > Delta_{5->25}/20); also report strict raw Delta_{0->1} > Delta_{5->25}."
+  }
+}

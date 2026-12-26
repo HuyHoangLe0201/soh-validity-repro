@@ -1,0 +1,15 @@
+task,scope,featset,n_rows_eval,lgbm_pooled_rmse,ridge_pooled_rmse,lgbm_balanced_rmse,ridge_balanced_rmse,lgbm_macro_rmse,ridge_macro_rmse,lgbm_wins_70,top5_se_lgbm_pct,top5_se_ridge_pct,conf_width,cov_pooled_90,cov_macro_cell_90,cov_p10_cell_90
+MATR_P3_Policy_LOGO,rk_ge_4,F1,114148,4.1808,3.2958,2.8434,3.1562,2.2699,2.977,58.0,75.79,37.82,,,,
+MATR_P3_Policy_LOGO,rk_ge_4,F1+,114148,1.9633,3.0877,1.7282,3.0573,1.4523,2.7114,66.0,58.83,46.4,,,,
+CrossLab_HUST->MATR,rk_ge_4,pred=F2|q=F2,90412,9.8643,,,,,,,,,14.2224,49.67,49.48,6.16
+CrossLab_HUST->MATR,rk_ge_4,pred=F2|q=F2+,90412,9.8643,,,,,,,,,4.9571,10.85,15.34,0.0
+CrossLab_HUST->MATR,rk_ge_4,pred=F2+|q=F2,90412,6.8825,,,,,,,,,14.2224,64.36,64.7,24.55
+CrossLab_HUST->MATR,rk_ge_4,pred=F2+|q=F2+,90412,6.8825,,,,,,,,,4.9571,21.87,24.97,1.02
+CrossLab_MATR->HUST,rk_ge_4,pred=F2|q=F2,145814,8.2609,,,,,,,,,8.8153,25.51,25.14,16.89
+CrossLab_MATR->HUST,rk_ge_4,pred=F2|q=F2+,145814,8.2609,,,,,,,,,4.5214,12.4,12.2,6.47
+CrossLab_MATR->HUST,rk_ge_4,pred=F2+|q=F2,145814,7.9689,,,,,,,,,8.8153,25.76,24.9,12.86
+CrossLab_MATR->HUST,rk_ge_4,pred=F2+|q=F2+,145814,7.9689,,,,,,,,,4.5214,12.89,12.53,7.28
+CrossLab_HUST->MATR,all_train_ge4_eval,pred=F2|eval_only,90412,11.555,,,,,,,,,,,,
+CrossLab_HUST->MATR,all_train_ge4_eval,pred=F2+|eval_only,90412,7.4018,,,,,,,,,,,,
+CrossLab_MATR->HUST,all_train_ge4_eval,pred=F2|eval_only,145814,8.152,,,,,,,,,,,,
+CrossLab_MATR->HUST,all_train_ge4_eval,pred=F2+|eval_only,145814,7.9495,,,,,,,,,,,,

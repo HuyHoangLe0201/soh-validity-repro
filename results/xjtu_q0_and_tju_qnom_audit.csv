@@ -1,0 +1,30 @@
+dataset,audit_item,variant,model,protocol,metric_name,value,extra_note
+xjtu,Q0_first5_recorded_equivalence,all_55_cells_vs_24_missing_cyc2_6,Diagnostic,all,max_abs_diff_Ah,0.0,"n_with_2_6=31 (B1-3), n_missing_2_6=24 (B4-6: 16@c7, 8@c21); miss_diff=0.0"
+xjtu_31cells,F1p_P3_collinearity,alpha=1,Ridge,P3_canonical,late40_rmse,1122.0939,cond(X_std_fold0)=2.26e+02
+xjtu_31cells,F1p_P3_collinearity,alpha=10,Ridge,P3_canonical,late40_rmse,1334.2887,cond(X_std_fold0)=2.26e+02
+xjtu_31cells,F1p_P3_collinearity,alpha=100,Ridge,P3_canonical,late40_rmse,2088.9797,cond(X_std_fold0)=2.26e+02
+xjtu_31cells,F1p_P3_collinearity,alpha=1000,Ridge,P3_canonical,late40_rmse,2498.7475,cond(X_std_fold0)=2.26e+02
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,Ridge,P2,late40_rmse,4.1829,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,LightGBM,P2,late40_rmse,0.8823,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,Ridge,P3_canonical,late40_rmse,6.5874,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,LightGBM,P3_canonical,late40_rmse,2.7529,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,Ridge,PT,late40_rmse,6.0376,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_filt,LightGBM,PT,late40_rmse,5.1865,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,Ridge,P2,late40_rmse,4.1791,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,LightGBM,P2,late40_rmse,0.8831,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,Ridge,P3_canonical,late40_rmse,6.2244,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,LightGBM,P3_canonical,late40_rmse,2.8138,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,Ridge,PT,late40_rmse,6.0376,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,train_only_med_filt,LightGBM,PT,late40_rmse,5.1865,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,Ridge,P2,late40_rmse,4.4717,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,LightGBM,P2,late40_rmse,0.8254,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,Ridge,P3_canonical,late40_rmse,7.3635,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,LightGBM,P3_canonical,late40_rmse,3.0594,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,Ridge,PT,late40_rmse,6.2374,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,mfg_nominal_filt,LightGBM,PT,late40_rmse,5.5192,"n_rows=59160, dropped=62"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,Ridge,P2,late40_rmse,4.2042,"n_rows=59222, dropped=0"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,LightGBM,P2,late40_rmse,0.9353,"n_rows=59222, dropped=0"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,Ridge,P3_canonical,late40_rmse,6.6965,"n_rows=59222, dropped=0"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,LightGBM,P3_canonical,late40_rmse,3.2295,"n_rows=59222, dropped=0"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,Ridge,PT,late40_rmse,5.9939,"n_rows=59222, dropped=0"
+tju,Qnom_and_filter_sensitivity,global_early_med_unfilt,LightGBM,PT,late40_rmse,5.2052,"n_rows=59222, dropped=0"

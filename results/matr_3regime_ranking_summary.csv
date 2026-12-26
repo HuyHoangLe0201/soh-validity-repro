@@ -1,0 +1,4 @@
+evaluation_domain,pooled_lgbm,pooled_ridge,pooled_winner,macro_lgbm,macro_ridge,macro_winner,lgbm_policy_wins,indep_binomial_p,top5_se_lgbm_pct,top5_se_ridge_pct
+"All cycles, F1",4.165,3.293,Ridge,2.263,2.975,LightGBM,58/70,2.2489162308892232e-08,75.8,37.8
+"Late 40%, F1",3.435,4.018,LightGBM,2.237,3.497,LightGBM,64/70,2.44272646814786e-13,59.8,44.3
+"All cycles, F1+",1.929,3.084,LightGBM,1.437,2.707,LightGBM,66/70,1.6502251632246126e-15,57.7,46.4

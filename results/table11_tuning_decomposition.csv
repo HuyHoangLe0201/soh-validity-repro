@@ -1,0 +1,17 @@
+dataset,model,source,fixed,nested_cell_inner,nested_group_inner,reported_fold_sel,inner_unit_selection_gap_pct,reported_fold_selection_gap_pct,combined_gap_pct
+MATR (batch),Ridge,Table11_canonical_rounded,4.4,4.44,4.54,4.4,-2.25,3.08,0.9
+MATR (batch),LightGBM,Table11_canonical_rounded,5.8,5.47,5.42,5.42,0.91,0.0,0.91
+MATR (batch),XGBoost,Table11_canonical_rounded,5.8,5.51,5.4,5.41,2.0,-0.19,1.81
+MATR (batch),RandomForest,Table11_canonical_rounded,6.43,6.18,6.3,5.88,-1.94,6.67,4.85
+HUST,Ridge,Table11_canonical_rounded,0.21,0.21,0.21,0.21,0.0,0.0,0.0
+HUST,LightGBM,Table11_canonical_rounded,0.29,0.27,0.27,0.27,0.0,0.0,0.0
+HUST,XGBoost,Table11_canonical_rounded,0.31,0.33,0.35,0.32,-6.06,8.57,3.03
+HUST,RandomForest,Table11_canonical_rounded,0.38,0.35,0.35,0.35,0.0,0.0,0.0
+XJTU,Ridge,Table11_canonical_rounded,7.39,7.29,5.62,4.73,22.91,15.84,35.12
+XJTU,LightGBM,Table11_canonical_rounded,2.92,3.32,3.43,2.59,-3.31,24.49,21.99
+XJTU,XGBoost,Table11_canonical_rounded,4.37,4.68,2.48,2.44,47.01,1.61,47.86
+XJTU,RandomForest,Table11_canonical_rounded,2.48,2.49,2.3,2.25,7.63,2.17,9.64
+TJU (G=11),Ridge,Table11_canonical_rounded,6.25,6.09,6.04,6.04,0.82,0.0,0.82
+TJU (G=11),LightGBM,Table11_canonical_rounded,2.2,2.03,2.33,2.0,-14.78,14.16,1.48
+TJU (G=11),XGBoost,Table11_canonical_rounded,2.27,1.92,2.24,1.92,-16.67,14.29,0.0
+TJU (G=11),RandomForest,Table11_canonical_rounded,2.45,2.44,2.53,2.36,-3.69,6.72,3.28

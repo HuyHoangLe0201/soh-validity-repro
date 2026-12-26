@@ -1,0 +1,14 @@
+dataset,group_definition,r_g,p3_p2_ratio_lgbm
+matr,batch,2.0,2.2
+matr,input_space_cluster,1.8,1.8
+matr,C_rate_bin,1.1,1.6
+matr,charging_policy,1.1,1.6
+hust,identifier_group,1.0,0.9
+hust,input_space_cluster,2.3,5.1
+xjtu,batch,6.0,2.2
+xjtu,input_space_cluster,8.1,2.3
+tju,type_x_condition,2.8,3.0
+tju,cell_type,5.7,5.2
+tju,temperature,3.5,5.0
+tju,charging_rate,28.3,12.4
+tju,input_space_cluster,16.7,5.1

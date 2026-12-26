@@ -1,0 +1,4 @@
+protocol_used,batch,n_late_rows,n_cells,n_policies,n_policies_shared_across_batches_total,pooled_rmse_lgbm,pooled_rmse_ridge,macro_policy_rmse_lgbm,macro_policy_rmse_ridge,lgbm_policy_wins,se_share_of_total_lgbm_pct
+P3_policy70_logo,1,16877,46,23,2,3.582,3.738,2.886,3.494,20,39.97
+P3_policy70_logo,2,8623,43,41,2,2.662,3.588,1.743,3.337,40,11.28
+P3_policy70_logo,3,20417,46,8,2,3.597,4.395,3.368,4.597,6,48.76

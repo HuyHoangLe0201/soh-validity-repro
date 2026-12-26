@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the article below."
+title: "Evaluation Validity in Battery State-of-Health Estimation: Critical Review and Controlled Study of Degradation-Stage Coverage"
+type: article
+authors:
+  - family-names: Le
+    given-names: Huy Hoang
+  - family-names: Nguyen
+    given-names: Quang Tan
+  - family-names: Nguyen
+    given-names: Phi Long
+  - family-names: Ngo
+    given-names: Van Quang Binh
+  - family-names: Quang
+    given-names: Nguyen Khanh
+  - family-names: Nguyen
+    given-names: Kim-Anh
+year: 2026
+repository-code: "https://github.com/HuyHoangLe0201/soh-validity-repro"
+license: MIT

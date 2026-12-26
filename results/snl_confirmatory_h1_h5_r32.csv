@@ -1,0 +1,6 @@
+hypothesis,description,metric,passed,verdict,detail
+H1,Chronological RMSE > matched cell-disjoint RMSE (12/12 pairs),12/12,True,Pass,ratio range 2.49-7.41x (locked seed=0)
+H2,Equal-budget Gamma_eq > 0 (95% CI lo > 0) for LGBM & Ridge,"LGBM=+3.89[+3.17,+4.61]; Ridge=+2.42[+1.81,+2.75]",True,Pass,"N0_mid=300, seed=0, p_min=1/4001=0.00025"
+H3,5% replacement LightGBM Delta_RMSE > 0 (95% CI lo > 0),"+3.55 [+2.89,+4.20] pp (rec=77.1%)",True,Pass,"E_n=5.45, F_N=0.84"
+H4,Distributed (sparse & causal) < terminal LightGBM RMSE at 5%,"term=2.62, sparse=1.99, geom=3.43, stride=3.41, drift_pre=3.57, drift_dev=3.58",False,Fail,retro_sparse_pass=True (+24.2%); prosp_fullpool_pass=False (best_causal=3.41)
+H5,Diminishing returns: d(0->1%) > d(5->25%)/20 (also raw d01 > d525),"d01=2.585 pp, d525=0.751 pp (per-1%: 0.038 pp)",True,Pass,strict_raw_d01_gt_d525=True
